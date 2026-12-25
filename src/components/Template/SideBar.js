@@ -15,7 +15,8 @@ const SideBar = () => (
       </Link>
       <header>
         <h2>Lyle Christine</h2>
-        <h3>Senior Software Developer ☕</h3>
+        <h3>Senior Software Engineer</h3>
+        <h4>Java · Python · Distributed Systems · AI</h4>
       </header>
     </section>
 
