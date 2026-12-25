@@ -10,7 +10,7 @@ const Articles = () => (
     <article className="post" id="projects">
       <header>
         <div className="title">
-          <h2 data-testid="heading"><Link to="/articles">Articles 📚</Link></h2>
+          <h2 data-testid="heading"><Link to="/articles">Articles</Link></h2>
           <p><b><a href="https://write.as/christova/">christova.writeas.com</a></b> has a collection
             of articles on various <b><a href="https://write.as/christova/"> tech topics</a></b>.
           </p>
@@ -20,7 +20,7 @@ const Articles = () => (
                 href="https://write.as/christova/"
                 className="scroll-link"
               >
-                📝
+                📚
               </a>
             </b>
           </h3>
