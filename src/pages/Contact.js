@@ -16,11 +16,12 @@ const Contact = () => (
         </div>
       </header>
       <div className="email">
-        <p>Feel free to get in touch:</p>
+        <p>Let&apos;s connect! 💬</p>
         <ul>
-          <b><a href="mailto:cxz@gmx.com" className="contact-link">✉️ Email</a></b><br /><br />
-          <b><a href="https://www.linkedin.com/in/lylechristine/" className="contact-link">🔗 LinkedIn</a></b>
+          <b><a href="https://www.linkedin.com/in/lylechristine/" className="contact-link">🔗 LinkedIn</a></b><br /><br />
+          <b><a href="mailto:cxz@gmx.com" className="contact-link">✉️ Email</a></b>
         </ul>
+        <p>I&apos;ll look forward to hearing from you! 🤝</p>
         <img
           src="https://live.staticflickr.com/65535/55211270141_b4e7f56011_n.jpg"
           style={{ height: '400px' }}

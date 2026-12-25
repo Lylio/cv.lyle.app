@@ -16,7 +16,9 @@ const SideBar = () => (
       <header>
         <h2>Lyle Christine</h2>
         <h3>Senior Software Engineer</h3>
-        <h4>Java · Python · Distributed Systems · AI</h4>
+        <h4 style={{ color: '#808080' }}>
+          Java · Python · Distributed Systems · AI
+        </h4>
       </header>
     </section>
 

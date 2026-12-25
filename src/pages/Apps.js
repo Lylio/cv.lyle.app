@@ -11,7 +11,7 @@ const Apps = () => (
         <div className="title">
           <h2 data-testid="heading"><Link to="/apps">Apps</Link></h2>
           <p>
-            A selection of six software engineering projects exploring Java,
+            A selection of software engineering projects exploring Java,
             Spring Boot, distributed systems, secure networking, scheduling,
             performance analysis and AI-assisted investigation. These projects
             demonstrate back-end architecture, testing, persistence and
