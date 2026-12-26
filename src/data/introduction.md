@@ -1,4 +1,4 @@
-<b>Greetings! ☕</b>
+<b>Greetings! 🍀 🍂</b>
 <br/>
 My core list of tech-skills is an ongoing, evolving collection which is composed of professional
 experience, self-taught learning and academic study. My interests are varied: Java Back-End Development; Spring Boot; 
