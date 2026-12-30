@@ -1,5 +1,5 @@
 
-# cv.lyle.app
+# cv.lyle.app 🧩
 
 ## Description
 This is my online CV/Portfolio built with React. 
