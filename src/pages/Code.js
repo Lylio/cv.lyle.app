@@ -12,7 +12,7 @@ const Code = () => (
       <header>
         <div className="title">
           <h2 data-testid="heading">
-            <Link to="/certificates">Professional Certifications 🎓</Link>
+            <Link to="/certificates">Professional Certifications</Link>
           </h2>
           I use code challenge websites such as
           <b><a href="https://www.sololearn.com/en/profile/24431183" className="hover-link"> Sololearn </a></b>
@@ -28,7 +28,7 @@ const Code = () => (
             </h3>
           </div>
           <br />
-          <div id="certlist">Completed certificates are listed below:</div>
+          <div id="certlist">Completed certificates are listed below 🎓</div>
         </div>
       </header>
 

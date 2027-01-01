@@ -7,7 +7,7 @@ const Experience = ({ data }) => (
   <div className="experience">
     <div className="link-to" id="experience" />
     <div className="title">
-      <h3>Professional Experience 💼</h3>
+      <h3>Professional Experience</h3>
     </div>
     {data.map((job) => (
       <Job
