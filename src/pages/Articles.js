@@ -20,7 +20,11 @@ const Articles = () => (
                 href="https://write.as/christova/"
                 className="scroll-link"
               >
-                📚
+                <img
+                  src="/images/books.svg"
+                  alt="Articles"
+                  className="books-icon"
+                />
               </a>
             </b>
           </h3>
